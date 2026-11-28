@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-01T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Bolo de ontem é melhor que bolo de hoje?"
-  },
-  {
-    "data": "2026-11-01T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "A torta de limão dorme antes de ir pra caixa"
-  },
-  {
     "data": "2026-11-01T19:11-03:00",
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
     "titulo": "Laço de fita ou bilhete à mão?"
+  },
+  {
+    "data": "2026-11-28T19:11-03:00",
+    "slot": "noite_1",
+    "formato": "unboxing/embalagem",
+    "titulo": "Sábado à noite: a caixa fechando antes de sair"
+  },
+  {
+    "data": "2026-11-28T19:11-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "Sábado, 21h: a mensagem que me fez parar"
   }
 ]
