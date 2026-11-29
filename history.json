@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-02T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "O ateliê acordando depois do descanso"
-  },
-  {
-    "data": "2026-11-02T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Quantos lugares ainda tem na semana"
-  },
-  {
     "data": "2026-11-03T08:13-03:00",
     "slot": "manha_1",
     "formato": "bastidor de produção",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "curiosidade",
     "titulo": "Por que o panetone descansa de cabeça pra baixo"
+  },
+  {
+    "data": "2026-11-29T19:11-03:00",
+    "slot": "noite_1",
+    "formato": "Repost de cliente",
+    "titulo": "Domingo, 19h: a foto que chegou da casa dela"
+  },
+  {
+    "data": "2026-11-29T19:11-03:00",
+    "slot": "noite_1",
+    "formato": "História da marca",
+    "titulo": "Domingo, 21h: de onde vem La Motta"
   }
 ]
