@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-01T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "O cartãozinho que ninguém joga fora"
-  },
-  {
-    "data": "2026-11-01T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "O domingo que fecha a semana"
-  },
-  {
     "data": "2026-11-01T21:36-03:00",
     "slot": "noite_2",
     "formato": "boa noite",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "bastidor humano",
     "titulo": "Sábado, 21h: a mensagem que me fez parar"
+  },
+  {
+    "data": "2026-11-28T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "aviso de encomendas",
+    "titulo": "Sábado, 21h37: a última chamada da semana"
+  },
+  {
+    "data": "2026-11-28T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Boa noite de sábado: a cozinha desliga, o direct não"
   }
 ]
