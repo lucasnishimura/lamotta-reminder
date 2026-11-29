@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-02T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Caixa surpresa ou escolho cada um?"
-  },
-  {
-    "data": "2026-11-02T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que o brigadeiro belga dorme fora da geladeira"
-  },
-  {
     "data": "2026-11-02T19:12-03:00",
     "slot": "noite_1",
     "formato": "história da marca",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "caixinha de perguntas",
     "titulo": "Dúvida de encomenda? Manda aqui"
+  },
+  {
+    "data": "2026-11-29T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "Domingo, 13h40: o que ainda sai hoje"
+  },
+  {
+    "data": "2026-11-29T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "enquete de sabor",
+    "titulo": "Domingo pede decisão: qual eu separo pra você?"
   }
 ]
