@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-02T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O estalo do chocolate belga"
-  },
-  {
-    "data": "2026-11-02T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "passo a passo rápido",
-    "titulo": "Do limão à raspinha em 3 movimentos"
-  },
-  {
     "data": "2026-11-02T16:10-03:00",
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Domingo combina com quê?"
+  },
+  {
+    "data": "2026-11-29T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "Domingo, 10h: a caixinha de Natal em 4 gestos"
+  },
+  {
+    "data": "2026-11-29T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Dúvida de encomenda? Manda aqui"
   }
 ]
