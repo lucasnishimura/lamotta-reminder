@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-03T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "vitrine do produto",
-    "titulo": "O doce do dia saiu agora da bancada"
-  },
-  {
-    "data": "2026-11-03T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "enquete de sabor",
-    "titulo": "Você decide o sabor da fornada de quinta"
-  },
-  {
     "data": "2026-11-03T16:10-03:00",
     "slot": "tarde_2",
     "formato": "caixinha de perguntas",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Segunda, 8h20: doce antes das 9h, pode?"
+  },
+  {
+    "data": "2026-11-30T10:38-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "Segunda, 10h40: a caixa de Natal em 3 gestos"
+  },
+  {
+    "data": "2026-11-30T10:38-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "O barulhinho da baunilha abrindo ao meio"
   }
 ]
