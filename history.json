@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-03T08:13-03:00",
-    "slot": "manha_1",
-    "formato": "bastidor de produção",
-    "titulo": "A cozinha acordando na terça"
-  },
-  {
-    "data": "2026-11-03T08:13-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Café da manhã doce ou salgado?"
-  },
-  {
     "data": "2026-11-03T10:37-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "História da marca",
     "titulo": "Domingo, 21h: de onde vem La Motta"
+  },
+  {
+    "data": "2026-11-29T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Amanhã o mês vira e a lista de Natal abre"
+  },
+  {
+    "data": "2026-11-29T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Domingo apagando a luz, mas o direct continua aceso"
   }
 ]
