@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-03T19:10-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "O que vai na caixa e você não vê"
-  },
-  {
-    "data": "2026-11-03T19:10-03:00",
-    "slot": "noite_1",
-    "formato": "história da marca",
-    "titulo": "De onde veio o nome La Motta"
-  },
-  {
     "data": "2026-11-03T21:32-03:00",
     "slot": "noite_2",
     "formato": "enquete \"o que quer ver amanhã\"",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "Quiz",
     "titulo": "Quiz de segunda: adivinha o que tá saindo do forno"
+  },
+  {
+    "data": "2026-11-30T16:11-03:00",
+    "slot": "tarde_2",
+    "formato": "Curiosidade",
+    "titulo": "Segunda, 16h: por que o chocolate belga brilha"
+  },
+  {
+    "data": "2026-11-30T16:11-03:00",
+    "slot": "tarde_2",
+    "formato": "Isso ou aquilo",
+    "titulo": "Panetone ou chocotone na ceia?"
   }
 ]
