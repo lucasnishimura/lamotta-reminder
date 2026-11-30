@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-03T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "enquete \"o que quer ver amanhã\"",
-    "titulo": "Amanhã quem escolhe é você"
-  },
-  {
-    "data": "2026-11-03T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Os últimos lugares da quinta"
-  },
-  {
     "data": "2026-11-04T08:14-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "Isso ou aquilo",
     "titulo": "Panetone ou chocotone na ceia?"
+  },
+  {
+    "data": "2026-11-30T19:13-03:00",
+    "slot": "noite_1",
+    "formato": "unboxing/embalagem",
+    "titulo": "Segunda, 19h13: a caixa que ninguém vê antes de chegar"
+  },
+  {
+    "data": "2026-11-30T19:13-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "As nove mãos escritas da segunda"
   }
 ]
