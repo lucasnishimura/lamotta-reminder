@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-04T08:14-03:00",
-    "slot": "manha_1",
-    "formato": "bom dia",
-    "titulo": "Bom dia de quarta: café primeiro, lista depois"
-  },
-  {
-    "data": "2026-11-04T08:14-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Time acordar cedo ou time dorminhoco?"
-  },
-  {
     "data": "2026-11-04T10:37-03:00",
     "slot": "manha_2",
     "formato": "ingrediente do dia",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "bastidor humano",
     "titulo": "As nove mãos escritas da segunda"
+  },
+  {
+    "data": "2026-11-30T21:48-03:00",
+    "slot": "noite_2",
+    "formato": "aviso de encomendas",
+    "titulo": "Segunda, 21h48: amanhã o calendário vira"
+  },
+  {
+    "data": "2026-11-30T21:48-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "21h48: bancada limpa, forno frio"
   }
 ]
