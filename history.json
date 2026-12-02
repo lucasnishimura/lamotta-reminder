@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-05T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "A mensagem que chegou depois da festa"
-  },
-  {
-    "data": "2026-11-05T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "O laço que fecha o pedido da noite"
-  },
-  {
     "data": "2026-11-05T21:33-03:00",
     "slot": "noite_2",
     "formato": "contagem de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ingrediente do dia",
     "titulo": "Quarta, 10h43: a manteiga que não economizo"
+  },
+  {
+    "data": "2026-12-02T13:44-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Quarta, 13h44: o chocotone cortado ao meio, do jeito que ele abre"
+  },
+  {
+    "data": "2026-12-02T13:44-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz de quarta: chuta quantos ainda tem na bancada"
   }
 ]
