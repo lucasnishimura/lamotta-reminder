@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-06T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "O que estou fazendo agora",
-    "titulo": "O ateliê abrindo na sexta"
-  },
-  {
-    "data": "2026-11-06T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "Enquete leve",
-    "titulo": "Doce na hora ou depois do jantar?"
-  },
-  {
     "data": "2026-11-06T10:37-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "mito ou verdade",
     "titulo": "Panetone só fica bom depois de uns dias descansando?"
+  },
+  {
+    "data": "2026-12-02T19:15-03:00",
+    "slot": "noite_1",
+    "formato": "repost de cliente",
+    "titulo": "Quarta, 19h15: a mensagem que chegou junto com a foto do prato vazio"
+  },
+  {
+    "data": "2026-12-02T19:15-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "Quarta, 19h15: o bilhete escrito à mão antes da caixa fechar"
   }
 ]
