@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-05T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Gelado ou quentinho?"
-  },
-  {
-    "data": "2026-11-05T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que a semana fecha na quinta"
-  },
-  {
     "data": "2026-11-05T19:12-03:00",
     "slot": "noite_1",
     "formato": "repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Pão ou bolo? A mesa de quarta responde"
+  },
+  {
+    "data": "2026-12-02T10:43-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Quarta, 10h43: a farinha peneirada bem devagar"
+  },
+  {
+    "data": "2026-12-02T10:43-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "Quarta, 10h43: a manteiga que não economizo"
   }
 ]
