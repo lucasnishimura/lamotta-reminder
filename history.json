@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-05T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "A lista da semana fechou"
-  },
-  {
-    "data": "2026-11-05T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "Boa noite, com a primeira caixa de amanhã já no lugar"
-  },
-  {
     "data": "2026-11-06T08:12-03:00",
     "slot": "manha_1",
     "formato": "O que estou fazendo agora",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "quiz",
     "titulo": "Quiz de quarta: chuta quantos ainda tem na bancada"
+  },
+  {
+    "data": "2026-12-02T16:15-03:00",
+    "slot": "tarde_2",
+    "formato": "isso ou aquilo",
+    "titulo": "Quentinho do forno ou geladinho de um dia pra outro?"
+  },
+  {
+    "data": "2026-12-02T16:15-03:00",
+    "slot": "tarde_2",
+    "formato": "mito ou verdade",
+    "titulo": "Panetone só fica bom depois de uns dias descansando?"
   }
 ]
