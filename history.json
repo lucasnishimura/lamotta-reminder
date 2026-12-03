@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-06T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "história da marca",
-    "titulo": "A torta que nasceu de um teste pra família"
-  },
-  {
-    "data": "2026-11-06T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "A última caixa da sexta saindo pela porta"
-  },
-  {
     "data": "2026-11-06T21:32-03:00",
     "slot": "noite_2",
     "formato": "prévia do amanhã",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "passo a passo rápido",
     "titulo": "Quinta, 10h52: o teste do dedo antes do forno"
+  },
+  {
+    "data": "2026-12-03T13:44-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "Quinta, 13h44: o que ainda sai hoje (e até quando dá pra pedir)"
+  },
+  {
+    "data": "2026-12-03T13:44-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz de quinta: o que vem dentro da caixa de presente?"
   }
 ]
