@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-06T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "Vitrine do produto",
-    "titulo": "A bandeja de brownies que sai pra retirada hoje"
-  },
-  {
-    "data": "2026-11-06T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "Enquete de sabor",
-    "titulo": "Sábado tem fornada e quem escolhe é você"
-  },
-  {
     "data": "2026-11-06T16:10-03:00",
     "slot": "tarde_2",
     "formato": "mito ou verdade",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Quarta, 21h45: o avental pendurado e a luz apagando"
+  },
+  {
+    "data": "2026-12-03T08:17-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Quinta, 8h17: o forno acordou antes de mim (de novo)"
+  },
+  {
+    "data": "2026-12-03T08:17-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Quinta, 8h17: os chocotones passaram a noite de cabeça pra baixo"
   }
 ]
