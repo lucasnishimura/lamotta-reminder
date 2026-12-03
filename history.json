@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-06T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O estalo do maçarico"
-  },
-  {
-    "data": "2026-11-06T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "Pergunta sem medo"
-  },
-  {
     "data": "2026-11-06T13:38-03:00",
     "slot": "tarde_1",
     "formato": "Vitrine do produto",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "bastidor humano",
     "titulo": "Quarta, 19h15: o bilhete escrito à mão antes da caixa fechar"
+  },
+  {
+    "data": "2026-12-02T21:45-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Quarta, 21h45: a lista de quinta já tem nome"
+  },
+  {
+    "data": "2026-12-02T21:45-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Quarta, 21h45: o avental pendurado e a luz apagando"
   }
 ]
