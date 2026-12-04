@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-07T21:37-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "O domingo já tem dono"
-  },
-  {
-    "data": "2026-11-07T21:37-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "Boa noite com aviso de encomenda"
-  },
-  {
     "data": "2026-11-08T08:10-03:00",
     "slot": "manha_1",
     "formato": "O que estou fazendo agora",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ingrediente do dia",
     "titulo": "Sexta, 10h37: o barulhinho do laço vermelho fechando a caixa"
+  },
+  {
+    "data": "2026-12-04T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Sexta, 13h37: o que ainda dá tempo de sair hoje"
+  },
+  {
+    "data": "2026-12-04T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "enquete de sabor",
+    "titulo": "Sexta, 13h37: qual sabor eu separo pra você hoje?"
   }
 ]
