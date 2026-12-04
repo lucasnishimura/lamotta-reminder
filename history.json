@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-08T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "Ingrediente do dia",
-    "titulo": "O ovo caipira que dá cor ao bolo"
-  },
-  {
-    "data": "2026-11-08T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O estalo do chocolate quebrando"
-  },
-  {
     "data": "2026-11-08T13:37-03:00",
     "slot": "tarde_1",
     "formato": "cardápio/encomenda",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
     "titulo": "Sexta, 16h: do jeito que ela chega até você"
+  },
+  {
+    "data": "2026-12-04T19:10-03:00",
+    "slot": "noite_1",
+    "formato": "Repost de cliente",
+    "titulo": "Sexta, 19h10: o vídeo que chegou junto com a caixa"
+  },
+  {
+    "data": "2026-12-04T19:10-03:00",
+    "slot": "noite_1",
+    "formato": "História da marca",
+    "titulo": "Sexta, 19h10: o primeiro Natal que saiu daqui"
   }
 ]
