@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-07T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Doce pra dividir ou doce só seu?"
-  },
-  {
-    "data": "2026-11-07T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que eu não corto bolo quente"
-  },
-  {
     "data": "2026-11-07T19:10-03:00",
     "slot": "noite_1",
     "formato": "bastidor humano",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "aviso de encomendas",
     "titulo": "As vagas de dezembro estão sumindo do caderno"
+  },
+  {
+    "data": "2026-12-04T08:12-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Sexta, 8h12: o café veio depois do forno"
+  },
+  {
+    "data": "2026-12-04T08:12-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Sexta é dia de fechar caixa por caixa"
   }
 ]
