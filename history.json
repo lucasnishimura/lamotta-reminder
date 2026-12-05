@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-08T21:36-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "A segunda que já está montada na bancada"
-  },
-  {
-    "data": "2026-11-08T21:36-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Terça e quarta estão quase fechando"
-  },
-  {
     "data": "2026-11-09T08:12-03:00",
     "slot": "manha_1",
     "formato": "Bastidor de produção",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ASMR/close",
     "titulo": "O restinho da tigela é meu"
+  },
+  {
+    "data": "2026-12-05T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "Sábado, 13h37: o que ainda dá tempo de encomendar pra amanhã"
+  },
+  {
+    "data": "2026-12-05T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz de sábado: qual sabor some primeiro da bancada?"
   }
 ]
