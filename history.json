@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-08T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Chocolate belga na geladeira"
-  },
-  {
-    "data": "2026-11-08T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "O doce da ceia de Natal"
-  },
-  {
     "data": "2026-11-08T19:11-03:00",
     "slot": "noite_1",
     "formato": "repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Sexta, 21h33: apagando a luz do ateliê"
+  },
+  {
+    "data": "2026-12-05T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Sábado, 8h11: o forno de plantão"
+  },
+  {
+    "data": "2026-12-05T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Café coado ou com leite?"
   }
 ]
