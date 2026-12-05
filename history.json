@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-08T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "A cliente que voltou e pediu o mesmo bolo"
-  },
-  {
-    "data": "2026-11-08T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "Chegou em casa: como guardar até a hora"
-  },
-  {
     "data": "2026-11-08T21:36-03:00",
     "slot": "noite_2",
     "formato": "prévia do amanhã",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Café coado ou com leite?"
+  },
+  {
+    "data": "2026-12-05T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "As frutas que esperaram a semana toda"
+  },
+  {
+    "data": "2026-12-05T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "O restinho da tigela é meu"
   }
 ]
