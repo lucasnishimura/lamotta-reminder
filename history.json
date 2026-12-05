@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-08T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "cardápio/encomenda",
-    "titulo": "O que ainda tem na bancada pra retirada hoje"
-  },
-  {
-    "data": "2026-11-08T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "quiz",
-    "titulo": "Quiz do domingo: qual sabor tá saindo mais?"
-  },
-  {
     "data": "2026-11-08T16:09-03:00",
     "slot": "tarde_2",
     "formato": "mito ou verdade",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "História da marca",
     "titulo": "Sexta, 19h10: o primeiro Natal que saiu daqui"
+  },
+  {
+    "data": "2026-12-04T21:33-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Sexta, 21h33: as últimas caixas do sábado"
+  },
+  {
+    "data": "2026-12-04T21:33-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Sexta, 21h33: apagando a luz do ateliê"
   }
 ]
