@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-10T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "Ingrediente do dia",
-    "titulo": "A manteiga em ponto de pomada"
-  },
-  {
-    "data": "2026-11-10T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "Passo a passo rápido",
-    "titulo": "Untar e enfarinhar em 3 passos"
-  },
-  {
     "data": "2026-11-10T13:37-03:00",
     "slot": "tarde_1",
     "formato": "Vitrine do produto",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "quiz",
     "titulo": "Chuta quantas ainda cabem antes do Natal"
+  },
+  {
+    "data": "2026-12-06T16:10-03:00",
+    "slot": "tarde_2",
+    "formato": "isso ou aquilo",
+    "titulo": "Fatia fininha pra durar ou fatia grossa sem culpa?"
+  },
+  {
+    "data": "2026-12-06T16:10-03:00",
+    "slot": "tarde_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "O doce que você esconderia da família"
   }
 ]
