@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-09T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Bolo de véspera é melhor?"
-  },
-  {
-    "data": "2026-11-09T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que eu bato a forma na bancada"
-  },
-  {
     "data": "2026-11-09T21:32-03:00",
     "slot": "noite_2",
     "formato": "Enquete — o que quer ver amanhã",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "Aviso de encomendas",
     "titulo": "Domingo eu descanso, o caderno não"
+  },
+  {
+    "data": "2026-12-06T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "o que estou fazendo agora",
+    "titulo": "Domingo, 8h11: antes de tudo, o café"
+  },
+  {
+    "data": "2026-12-06T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Domingo de manhã combina com o quê?"
   }
 ]
