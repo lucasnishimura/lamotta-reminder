@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-09T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "Enquete — o que quer ver amanhã",
-    "titulo": "Amanhã você escolhe o bastidor"
-  },
-  {
-    "data": "2026-11-09T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "Contagem de encomendas",
-    "titulo": "O caderno da semana aberto"
-  },
-  {
     "data": "2026-11-10T08:12-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Domingo de manhã combina com o quê?"
+  },
+  {
+    "data": "2026-12-06T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "O primeiro ovo do domingo"
+  },
+  {
+    "data": "2026-12-06T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Cheirinho de forno, cheirinho de lembrança"
   }
 ]
