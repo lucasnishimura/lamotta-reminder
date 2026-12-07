@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-10T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "O ateliê dorme primeiro"
-  },
-  {
-    "data": "2026-11-10T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Quem já tá na lista de quinta"
-  },
-  {
     "data": "2026-11-11T08:12-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Segunda pede doce antes ou depois do café?"
+  },
+  {
+    "data": "2026-12-07T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "Segunda, 10h40: a massa que descansa a manhã inteira"
+  },
+  {
+    "data": "2026-12-07T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "A baunilha que eu abro na unha"
   }
 ]
