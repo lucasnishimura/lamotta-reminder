@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-10T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "A caixa que voltou vazia"
-  },
-  {
-    "data": "2026-11-10T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "história da marca",
-    "titulo": "De onde veio o La Motta"
-  },
-  {
     "data": "2026-11-10T21:33-03:00",
     "slot": "noite_2",
     "formato": "boa noite",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Bancada limpa, caderno fechado"
+  },
+  {
+    "data": "2026-12-07T08:13-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Segunda, 8h13: a primeira fornada da semana"
+  },
+  {
+    "data": "2026-12-07T08:13-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Segunda pede doce antes ou depois do café?"
   }
 ]
