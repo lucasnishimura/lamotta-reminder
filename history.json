@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-11T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "bom dia",
-    "titulo": "Bom dia de quarta, café antes da farinha"
-  },
-  {
-    "data": "2026-11-11T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Cheiro de manhã: café ou bolo?"
-  },
-  {
     "data": "2026-11-11T10:37-03:00",
     "slot": "manha_2",
     "formato": "Passo a passo rápido",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ingrediente do dia",
     "titulo": "A baunilha que eu abro na unha"
+  },
+  {
+    "data": "2026-12-07T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "enquete de sabor",
+    "titulo": "Segunda pede qual? A bancada tem dois campeões"
+  },
+  {
+    "data": "2026-12-07T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "As datas de dezembro que ainda estão em branco"
   }
 ]
