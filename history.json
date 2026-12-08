@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-11T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Café das 4: brownie ou torta de limão?"
-  },
-  {
-    "data": "2026-11-11T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Panetone caseiro melhora com o tempo?"
-  },
-  {
     "data": "2026-11-11T19:12-03:00",
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "A trilha da primeira fornada"
+  },
+  {
+    "data": "2026-12-08T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Terça, 10h41: o crec do papel manteiga"
+  },
+  {
+    "data": "2026-12-08T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "A pitada de sal que ninguém vê"
   }
 ]
