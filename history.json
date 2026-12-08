@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-11T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "A caixa de presente que fecha o dia"
-  },
-  {
-    "data": "2026-11-11T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "O elogio que chegou às 19h"
-  },
-  {
     "data": "2026-11-11T21:34-03:00",
     "slot": "noite_2",
     "formato": "contagem de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ingrediente do dia",
     "titulo": "A pitada de sal que ninguém vê"
+  },
+  {
+    "data": "2026-12-08T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Terça, 13h40: o que saiu do forno e ainda tá aqui"
+  },
+  {
+    "data": "2026-12-08T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz de terça: até quando dá pra pedir pro sábado?"
   }
 ]
