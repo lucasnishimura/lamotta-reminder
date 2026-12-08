@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-11T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "Passo a passo rápido",
-    "titulo": "A borda limpa da torta em 3 gestos"
-  },
-  {
-    "data": "2026-11-11T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "Caixinha de perguntas",
-    "titulo": "O doce que fez você fechar os olhos"
-  },
-  {
     "data": "2026-11-11T13:38-03:00",
     "slot": "tarde_1",
     "formato": "Vitrine do produto",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "cardápio/encomenda",
     "titulo": "As datas de dezembro que ainda estão em branco"
+  },
+  {
+    "data": "2026-12-07T21:32-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Terça já começou a ser separada"
+  },
+  {
+    "data": "2026-12-07T21:32-03:00",
+    "slot": "noite_2",
+    "formato": "enquete \"o que quer ver amanhã\"",
+    "titulo": "Você escolhe o primeiro story da terça"
   }
 ]
