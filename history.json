@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-12T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "bom dia",
-    "titulo": "Bom dia de quinta: a cozinha acende antes de mim"
-  },
-  {
-    "data": "2026-11-12T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "bastidor de produção",
-    "titulo": "O forno acendendo é o meu bom dia"
-  },
-  {
     "data": "2026-11-12T10:38-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Terça, 21h32: o ateliê depois que o forno apaga"
+  },
+  {
+    "data": "2026-12-09T08:15-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Quarta, 8h15: a bancada já tá de pé"
+  },
+  {
+    "data": "2026-12-09T08:15-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Doce antes do café: confessa"
   }
 ]
