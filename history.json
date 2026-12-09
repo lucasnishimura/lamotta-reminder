@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-12T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O maçarico acende e o cheiro muda"
-  },
-  {
-    "data": "2026-11-12T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "passo a passo rápido",
-    "titulo": "A casquinha do brownie em 3 passos"
-  },
-  {
     "data": "2026-11-12T13:37-03:00",
     "slot": "tarde_1",
     "formato": "Vitrine do produto",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Doce antes do café: confessa"
+  },
+  {
+    "data": "2026-12-09T10:40-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "Quarta, 10h40: do forno pra sua mesa em três gestos"
+  },
+  {
+    "data": "2026-12-09T10:40-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "Quarta, 10h40: o chocolate que quebra seco"
   }
 ]
