@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-11T21:34-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Quinta quase fechada e sábado o Natal abre"
-  },
-  {
-    "data": "2026-11-11T21:34-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "A massa descansa, eu também"
-  },
-  {
     "data": "2026-11-12T08:12-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "quiz",
     "titulo": "Quiz de terça: até quando dá pra pedir pro sábado?"
+  },
+  {
+    "data": "2026-12-08T21:32-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Terça, 21h32: as datas de dezembro que fecharam hoje"
+  },
+  {
+    "data": "2026-12-08T21:32-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Terça, 21h32: o ateliê depois que o forno apaga"
   }
 ]
