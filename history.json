@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-12T21:34-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "Sexta é o dia da torta de limão"
-  },
-  {
-    "data": "2026-11-12T21:34-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "As caixas de sexta já têm nome"
-  },
-  {
     "data": "2026-11-13T10:37-03:00",
     "slot": "manha_2",
     "formato": "Ingrediente do dia",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "repost de cliente",
     "titulo": "O recado que chegou depois da entrega"
+  },
+  {
+    "data": "2026-12-09T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Quarta, 21h37: o caderno de quinta já tem nome"
+  },
+  {
+    "data": "2026-12-09T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "A massa de quinta já tá descansando"
   }
 ]
