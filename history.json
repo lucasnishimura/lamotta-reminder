@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-13T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "Ingrediente do dia",
-    "titulo": "O limão siciliano que abre a sexta"
-  },
-  {
-    "data": "2026-11-13T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O merengue subindo no fouet"
-  },
-  {
     "data": "2026-11-13T13:37-03:00",
     "slot": "tarde_1",
     "formato": "Cardápio/encomenda",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "prévia do amanhã",
     "titulo": "A massa de quinta já tá descansando"
+  },
+  {
+    "data": "2026-12-10T08:15-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Bom dia com cheiro de forno"
+  },
+  {
+    "data": "2026-12-10T08:15-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Café ou bolo: o que te tira da cama?"
   }
 ]
