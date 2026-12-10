@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-13T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Sábado com nome na caixa"
-  },
-  {
-    "data": "2026-11-13T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "A primeira fornada de panetone do ano"
-  },
-  {
     "data": "2026-11-14T08:10-03:00",
     "slot": "manha_1",
     "formato": "o que estou fazendo agora",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "curiosidade",
     "titulo": "O bolo de ontem é o melhor de hoje"
+  },
+  {
+    "data": "2026-12-10T19:14-03:00",
+    "slot": "noite_1",
+    "formato": "repost de cliente",
+    "titulo": "Quinta, 19h14: o print que chegou no meio do jantar"
+  },
+  {
+    "data": "2026-12-10T19:14-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "Quinta, 19h14: a última caixa de Natal sai do ateliê"
   }
 ]
