@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-14T21:36-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "Sábado encerrado, luz apagada"
-  },
-  {
-    "data": "2026-11-14T21:36-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "A agenda da semana que vem"
-  },
-  {
     "data": "2026-11-15T08:10-03:00",
     "slot": "manha_1",
     "formato": "bastidor de produção",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "enquete de sabor",
     "titulo": "Sexta, 13h42: uma fornada só, você escolhe"
+  },
+  {
+    "data": "2026-12-11T16:13-03:00",
+    "slot": "tarde_2",
+    "formato": "isso ou aquilo",
+    "titulo": "Sexta, 16h: bolo de festa ou chocotone na ceia?"
+  },
+  {
+    "data": "2026-12-11T16:13-03:00",
+    "slot": "tarde_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Sexta, 16h: dúvida sobre a encomenda de Natal"
   }
 ]
