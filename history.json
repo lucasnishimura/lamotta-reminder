@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-14T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Fatia quentinha ou geladinha?"
-  },
-  {
-    "data": "2026-11-14T16:09-03:00",
-    "slot": "tarde_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "Que sabor de panetone você nunca viu por aí?"
-  },
-  {
     "data": "2026-11-14T21:36-03:00",
     "slot": "noite_2",
     "formato": "boa noite",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ingrediente do dia",
     "titulo": "As frutas vermelhas que chegaram hoje cedo"
+  },
+  {
+    "data": "2026-12-11T13:42-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Sexta, 13h42: o chocotone que saiu agora"
+  },
+  {
+    "data": "2026-12-11T13:42-03:00",
+    "slot": "tarde_1",
+    "formato": "enquete de sabor",
+    "titulo": "Sexta, 13h42: uma fornada só, você escolhe"
   }
 ]
