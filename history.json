@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-14T10:36-03:00",
-    "slot": "manha_2",
-    "formato": "Ingrediente do dia",
-    "titulo": "As frutas que dormem de molho"
-  },
-  {
-    "data": "2026-11-14T10:36-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O panetone esticando no gancho"
-  },
-  {
     "data": "2026-11-14T13:37-03:00",
     "slot": "tarde_1",
     "formato": "Enquete de sabor",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "enquete \"o que quer ver amanhã\"",
     "titulo": "Boa noite, amanhã você escolhe"
+  },
+  {
+    "data": "2026-12-11T08:14-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Sexta, 8h14: o caderno antes do café"
+  },
+  {
+    "data": "2026-12-11T08:14-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Time cima da hora ou time tudo pronto?"
   }
 ]
