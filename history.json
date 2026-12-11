@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-14T08:10-03:00",
-    "slot": "manha_1",
-    "formato": "o que estou fazendo agora",
-    "titulo": "Sábado, 8h: a cozinha acendendo devagar"
-  },
-  {
-    "data": "2026-11-14T08:10-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Café da manhã de sábado: cama ou balcão?"
-  },
-  {
     "data": "2026-11-14T10:36-03:00",
     "slot": "manha_2",
     "formato": "Ingrediente do dia",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "bastidor humano",
     "titulo": "Quinta, 19h14: a última caixa de Natal sai do ateliê"
+  },
+  {
+    "data": "2026-12-10T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Amanhã o ateliê acorda cedo"
+  },
+  {
+    "data": "2026-12-10T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "enquete \"o que quer ver amanhã\"",
+    "titulo": "Boa noite, amanhã você escolhe"
   }
 ]
