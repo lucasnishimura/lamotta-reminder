@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-14T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "Enquete de sabor",
-    "titulo": "Sábado à tarde: qual fornada eu ainda faço?"
-  },
-  {
-    "data": "2026-11-14T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "Cardápio/encomenda",
-    "titulo": "As últimas caixinhas de sábado"
-  },
-  {
     "data": "2026-11-14T16:09-03:00",
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Time cima da hora ou time tudo pronto?"
+  },
+  {
+    "data": "2026-12-11T10:40-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Sexta, 10h40: o puxa-fio do chocotone"
+  },
+  {
+    "data": "2026-12-11T10:40-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "As frutas vermelhas que chegaram hoje cedo"
   }
 ]
