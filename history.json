@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-15T08:10-03:00",
-    "slot": "manha_1",
-    "formato": "bastidor de produção",
-    "titulo": "Domingo, 8h: o ateliê limpo antes da bagunça boa"
-  },
-  {
-    "data": "2026-11-15T08:10-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Domingo de manhã: qual doce ganhava o almoço de hoje?"
-  },
-  {
     "data": "2026-11-15T10:37-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "caixinha de perguntas",
     "titulo": "Sexta, 16h: dúvida sobre a encomenda de Natal"
+  },
+  {
+    "data": "2026-12-11T19:14-03:00",
+    "slot": "noite_1",
+    "formato": "repost de cliente",
+    "titulo": "Sexta, 19h14: a mesa da festa antes do parabéns"
+  },
+  {
+    "data": "2026-12-11T19:14-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "Sexta, 19h14: a última entrega da semana no colo"
   }
 ]
