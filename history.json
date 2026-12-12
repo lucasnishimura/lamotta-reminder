@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-15T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Panetone: casca ou miolo?"
-  },
-  {
-    "data": "2026-11-15T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que panetone esfria de cabeça pra baixo"
-  },
-  {
     "data": "2026-11-15T19:11-03:00",
     "slot": "noite_1",
     "formato": "repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Doce na mesa de Natal: desde cedo ou só na sobremesa?"
+  },
+  {
+    "data": "2026-12-12T10:38-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Sábado, 10h39: o estalo da manteiga na panela"
+  },
+  {
+    "data": "2026-12-12T10:38-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Sábado, 10h40: qual doce não pode faltar na sua ceia?"
   }
 ]
