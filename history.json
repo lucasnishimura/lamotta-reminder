@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-15T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O estalo do chocolate belga"
-  },
-  {
-    "data": "2026-11-15T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "Caixinha de perguntas",
-    "titulo": "O doce que fecha o almoço de domingo"
-  },
-  {
     "data": "2026-11-15T13:37-03:00",
     "slot": "tarde_1",
     "formato": "Vitrine do produto",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "bastidor humano",
     "titulo": "Sexta, 19h14: a última entrega da semana no colo"
+  },
+  {
+    "data": "2026-12-11T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Sexta, 21h37: o sábado já tem dono"
+  },
+  {
+    "data": "2026-12-11T21:37-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Sexta, 21h37: o ateliê dorme primeiro"
   }
 ]
