@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-16T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "Cardápio/encomenda",
-    "titulo": "Segunda, 13h: o que ainda tem vaga essa semana"
-  },
-  {
-    "data": "2026-11-16T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "Enquete de sabor",
-    "titulo": "Sobrou pouquinho: qual você levaria hoje?"
-  },
-  {
     "data": "2026-11-16T16:11-03:00",
     "slot": "tarde_2",
     "formato": "caixinha de perguntas",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
     "titulo": "A caixa de Natal que sai do ateliê no sábado"
+  },
+  {
+    "data": "2026-12-12T21:41-03:00",
+    "slot": "noite_2",
+    "formato": "bastidor humano",
+    "titulo": "Sábado, 21h41: a luz apaga e o caderno de segunda já tá aberto"
+  },
+  {
+    "data": "2026-12-12T21:41-03:00",
+    "slot": "noite_2",
+    "formato": "curiosidade",
+    "titulo": "Por que eu falo de prazo antes de falar de sabor"
   }
 ]
