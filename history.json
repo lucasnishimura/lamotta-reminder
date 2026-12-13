@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-16T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "Quem vai ganhar panetone de você esse ano?"
-  },
-  {
-    "data": "2026-11-16T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Panetone bom não sai em um dia"
-  },
-  {
     "data": "2026-11-16T19:11-03:00",
     "slot": "noite_1",
     "formato": "história da marca",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "curiosidade",
     "titulo": "Por que eu falo de prazo antes de falar de sabor"
+  },
+  {
+    "data": "2026-12-13T08:12-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Domingo, 8h12: a caneca antes do forno"
+  },
+  {
+    "data": "2026-12-13T08:12-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Domingo pede o quê primeiro?"
   }
 ]
