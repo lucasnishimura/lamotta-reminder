@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-17T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "A mensagem que chegou às 19h"
-  },
-  {
-    "data": "2026-11-17T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "história da marca",
-    "titulo": "A primeira encomenda cabia numa foto"
-  },
-  {
     "data": "2026-11-17T21:34-03:00",
     "slot": "noite_2",
     "formato": "boa noite",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "A sobremesa do dia 25 já tem dono?"
+  },
+  {
+    "data": "2026-12-14T10:41-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Segunda, 10h41: o corte do chocotone ainda morno"
+  },
+  {
+    "data": "2026-12-14T10:41-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Segunda, 10h41: manda a dúvida que eu respondo com a mão na massa"
   }
 ]
