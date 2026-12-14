@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-17T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Dar doce ou ganhar doce?"
-  },
-  {
-    "data": "2026-11-17T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "A torta que você come amanhã foi feita hoje"
-  },
-  {
     "data": "2026-11-17T19:12-03:00",
     "slot": "noite_1",
     "formato": "repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "prévia do amanhã",
     "titulo": "Domingo, 21h42: o que o forno vai fazer amanhã cedo"
+  },
+  {
+    "data": "2026-12-14T08:15-03:00",
+    "slot": "manha_1",
+    "formato": "o que estou fazendo agora",
+    "titulo": "Segunda, 8h15: o café ao lado da lista"
+  },
+  {
+    "data": "2026-12-14T08:15-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "A sobremesa do dia 25 já tem dono?"
   }
 ]
