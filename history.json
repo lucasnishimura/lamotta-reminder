@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-18T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "passo a passo rápido",
-    "titulo": "Três gestos e a massa já tá na forma"
-  },
-  {
-    "data": "2026-11-18T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O barulho da calda encontrando o bolo"
-  },
-  {
     "data": "2026-11-18T16:10-03:00",
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "curiosidade",
     "titulo": "O chocotone dorme uma noite antes de ir pra você"
+  },
+  {
+    "data": "2026-12-14T19:13-03:00",
+    "slot": "noite_1",
+    "formato": "história da marca",
+    "titulo": "De onde vem o La Motta"
+  },
+  {
+    "data": "2026-12-14T19:13-03:00",
+    "slot": "noite_1",
+    "formato": "repost de cliente",
+    "titulo": "Ela pediu pra testar e mandou o print"
   }
 ]
