@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-18T21:34-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "Quinta é dia de fechar a lista"
-  },
-  {
-    "data": "2026-11-18T21:34-03:00",
-    "slot": "noite_2",
-    "formato": "enquete \"o que quer ver amanhã\"",
-    "titulo": "Amanhã quem escolhe é você"
-  },
-  {
     "data": "2026-11-19T10:37-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "bastidor de produção",
     "titulo": "Terça, 8h20: a fila de chocotones que acordou comigo"
+  },
+  {
+    "data": "2026-12-15T10:40-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "Terça, 10h40: o chocolate belga que abre a semana"
+  },
+  {
+    "data": "2026-12-15T10:40-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Terça, 10h41: pergunta do chocolate que eu respondo agora"
   }
 ]
