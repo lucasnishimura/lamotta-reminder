@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-19T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "Enquete de sabor",
-    "titulo": "Quinta, 13h: escolhe que eu separo"
-  },
-  {
-    "data": "2026-11-19T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "Quiz",
-    "titulo": "Quiz da quinta: você sabe a hora certa de pedir?"
-  },
-  {
     "data": "2026-11-19T16:10-03:00",
     "slot": "tarde_2",
     "formato": "mito ou verdade",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
     "titulo": "Presente de Natal: cesta ou caixinha?"
+  },
+  {
+    "data": "2026-12-15T19:14-03:00",
+    "slot": "noite_1",
+    "formato": "repost de cliente",
+    "titulo": "Terça, 19h15: chegou em casa e ela gravou"
+  },
+  {
+    "data": "2026-12-15T19:14-03:00",
+    "slot": "noite_1",
+    "formato": "unboxing/embalagem",
+    "titulo": "Terça, 19h20: abrindo uma caixa de Natal como se fosse sua"
   }
 ]
