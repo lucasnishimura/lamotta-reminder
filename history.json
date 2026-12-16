@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-20T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "ingrediente do dia",
-    "titulo": "A baunilha que abre a sexta"
-  },
-  {
-    "data": "2026-11-20T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "passo a passo rápido",
-    "titulo": "O ponto do brigadeiro em 3 gestos"
-  },
-  {
     "data": "2026-11-20T13:38-03:00",
     "slot": "tarde_1",
     "formato": "Vitrine do produto",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "quiz",
     "titulo": "Quantas caixinhas ainda cabem até sexta?"
+  },
+  {
+    "data": "2026-12-16T16:08-03:00",
+    "slot": "tarde_2",
+    "formato": "isso ou aquilo",
+    "titulo": "Chocotone: ao leite ou meio amargo?"
+  },
+  {
+    "data": "2026-12-16T16:08-03:00",
+    "slot": "tarde_2",
+    "formato": "curiosidade",
+    "titulo": "Por que o chocotone esfria de cabeça pra baixo"
   }
 ]
