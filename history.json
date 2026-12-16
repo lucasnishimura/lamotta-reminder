@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-19T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Chocotone é invenção brasileira"
-  },
-  {
-    "data": "2026-11-19T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que a lista fecha na quinta"
-  },
-  {
     "data": "2026-11-19T19:11-03:00",
     "slot": "noite_1",
     "formato": "bastidor humano",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
     "titulo": "Terça, 19h20: abrindo uma caixa de Natal como se fosse sua"
+  },
+  {
+    "data": "2026-12-15T21:32-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Contagem de encomendas: o que sai amanhã de manhã"
+  },
+  {
+    "data": "2026-12-15T21:32-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Boa noite: as caixas de quarta já estão de pé"
   }
 ]
