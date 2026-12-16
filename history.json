@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-19T21:31-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Contando as caixas de sexta em voz alta"
-  },
-  {
-    "data": "2026-11-19T21:31-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "Sexta acorda com cheiro de panetone"
-  },
-  {
     "data": "2026-11-20T08:12-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "A árvore já tá de pé ou tá no 'depois eu vejo'?"
+  },
+  {
+    "data": "2026-12-16T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Quarta, 10h40: o barulho da massa caindo na forma"
+  },
+  {
+    "data": "2026-12-16T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "Quarta, 10h45: a casquinha de chocolate em 3 tempos"
   }
 ]
