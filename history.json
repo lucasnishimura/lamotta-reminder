@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-20T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "A luz apaga, o sábado já tá na lista"
-  },
-  {
-    "data": "2026-11-20T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "enquete \"o que quer ver amanhã\"",
-    "titulo": "Sábado quem escolhe é você"
-  },
-  {
     "data": "2026-11-21T08:11-03:00",
     "slot": "manha_1",
     "formato": "bastidor de produção",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "A última caixinha do ano"
+  },
+  {
+    "data": "2026-12-17T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "A castanha que torra antes do chocotone"
+  },
+  {
+    "data": "2026-12-17T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "3 tempos pra massa ir dormir"
   }
 ]
