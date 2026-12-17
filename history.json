@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-20T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Feriadão: mesinha de docinhos ou fatia de bolo?"
-  },
-  {
-    "data": "2026-11-20T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que a gente pesa até a água"
-  },
-  {
     "data": "2026-11-20T21:33-03:00",
     "slot": "noite_2",
     "formato": "boa noite",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "enquete \"o que quer ver amanhã\"",
     "titulo": "Você escolhe o que eu mostro na quinta"
+  },
+  {
+    "data": "2026-12-17T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "A fileira de chocotones que a quinta acordou"
+  },
+  {
+    "data": "2026-12-17T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "A última caixinha do ano"
   }
 ]
