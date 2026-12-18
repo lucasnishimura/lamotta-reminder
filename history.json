@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-21T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Casca crocante ou miolo macio?"
-  },
-  {
-    "data": "2026-11-21T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que o panetone esfria de cabeça pra baixo"
-  },
-  {
     "data": "2026-11-21T19:11-03:00",
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Boa noite com a luz da bancada apagando"
+  },
+  {
+    "data": "2026-12-18T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "o que estou fazendo agora",
+    "titulo": "Sexta, 8h10: as etiquetas com nome antes do café"
+  },
+  {
+    "data": "2026-12-18T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Na sexta, o café fica do lado de quê?"
   }
 ]
