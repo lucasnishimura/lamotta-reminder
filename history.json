@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-21T21:36-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Contando em voz alta as caixas de domingo"
-  },
-  {
-    "data": "2026-11-21T21:36-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "A luz apaga, mas o cheiro fica"
-  },
-  {
     "data": "2026-11-22T08:10-03:00",
     "slot": "manha_1",
     "formato": "bastidor de produção",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ingrediente do dia",
     "titulo": "Sexta, 10h39: a manteiga que derrete devagar"
+  },
+  {
+    "data": "2026-12-18T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "Sexta, 13h38: o que ainda sai hoje e amanhã"
+  },
+  {
+    "data": "2026-12-18T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz rápido: qual recheio tem dentro?"
   }
 ]
