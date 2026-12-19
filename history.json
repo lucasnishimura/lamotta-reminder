@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-22T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "Cardápio/encomenda",
-    "titulo": "Domingo, 14h: o que ainda dá tempo de pedir"
-  },
-  {
-    "data": "2026-11-22T13:37-03:00",
-    "slot": "tarde_1",
-    "formato": "Enquete de sabor",
-    "titulo": "Domingo à tarde: qual sai do forno primeiro?"
-  },
-  {
     "data": "2026-11-22T16:10-03:00",
     "slot": "tarde_2",
     "formato": "mito ou verdade",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "repost de cliente",
     "titulo": "O print que chegou junto com a entrega"
+  },
+  {
+    "data": "2026-12-19T08:09-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Sábado, 8h: café em pé e a cozinha já acesa"
+  },
+  {
+    "data": "2026-12-19T08:09-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Sábado: café primeiro ou doce primeiro?"
   }
 ]
