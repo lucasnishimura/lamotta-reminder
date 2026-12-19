@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-22T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "Domingo, 20h: a última caixa do dia"
-  },
-  {
-    "data": "2026-11-22T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "O nome escrito à mão antes da tampa fechar"
-  },
-  {
     "data": "2026-11-22T21:36-03:00",
     "slot": "noite_2",
     "formato": "prévia do amanhã",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
     "titulo": "Fatia educada ou fatia sem culpa?"
+  },
+  {
+    "data": "2026-12-19T19:09-03:00",
+    "slot": "noite_1",
+    "formato": "unboxing/embalagem",
+    "titulo": "Sábado, 19h: a última caixa que fecha hoje"
+  },
+  {
+    "data": "2026-12-19T19:09-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "Sábado, 19h: sobrou uma fatia e um dedo de café"
   }
 ]
