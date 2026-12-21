@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-23T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "Cardápio/encomenda",
-    "titulo": "Segunda, 13h40: a agenda da semana abriu"
-  },
-  {
-    "data": "2026-11-23T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "Enquete de sabor",
-    "titulo": "Qual entra na fornada de quarta?"
-  },
-  {
     "data": "2026-11-23T16:10-03:00",
     "slot": "tarde_2",
     "formato": "caixinha de perguntas",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "enquete \"o que quer ver amanhã\"",
     "titulo": "Boa noite: amanhã quem escolhe o que eu gravo é você"
+  },
+  {
+    "data": "2026-12-21T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Segunda, 13h38: o que ainda sai antes do Natal"
+  },
+  {
+    "data": "2026-12-21T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz: quantas caixas ainda cabem até quarta?"
   }
 ]
