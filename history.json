@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-23T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "A foto que chegou do domingo"
-  },
-  {
-    "data": "2026-11-23T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "história da marca",
-    "titulo": "A foto antiga que eu nunca mostro"
-  },
-  {
     "data": "2026-11-23T21:31-03:00",
     "slot": "noite_2",
     "formato": "contagem de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "mito ou verdade",
     "titulo": "Chocotone que endureceu já era?"
+  },
+  {
+    "data": "2026-12-21T19:11-03:00",
+    "slot": "noite_1",
+    "formato": "unboxing/embalagem",
+    "titulo": "A caixa que fecha a segunda"
+  },
+  {
+    "data": "2026-12-21T19:11-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "Um nome em cada caixa"
   }
 ]
