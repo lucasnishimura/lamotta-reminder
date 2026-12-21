@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-23T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O som da farinha caindo na peneira"
-  },
-  {
-    "data": "2026-11-23T10:37-03:00",
-    "slot": "manha_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "Briga boa de família"
-  },
-  {
     "data": "2026-11-23T13:38-03:00",
     "slot": "tarde_1",
     "formato": "Cardápio/encomenda",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
     "titulo": "O cartãozinho escrito à mão que vai em cada caixa"
+  },
+  {
+    "data": "2026-12-20T21:36-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "A segunda que fecha a última fornada do ano"
+  },
+  {
+    "data": "2026-12-20T21:36-03:00",
+    "slot": "noite_2",
+    "formato": "enquete \"o que quer ver amanhã\"",
+    "titulo": "Boa noite: amanhã quem escolhe o que eu gravo é você"
   }
 ]
