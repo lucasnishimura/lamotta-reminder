@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-23T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "Quem vai ganhar doce seu nesse Natal?"
-  },
-  {
-    "data": "2026-11-23T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Panetone só dura porque tem conservante?"
-  },
-  {
     "data": "2026-11-23T19:11-03:00",
     "slot": "noite_1",
     "formato": "repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "quiz",
     "titulo": "Quiz: quantas caixas ainda cabem até quarta?"
+  },
+  {
+    "data": "2026-12-21T16:09-03:00",
+    "slot": "tarde_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "O doce que lembra o Natal da sua casa"
+  },
+  {
+    "data": "2026-12-21T16:09-03:00",
+    "slot": "tarde_2",
+    "formato": "mito ou verdade",
+    "titulo": "Chocotone que endureceu já era?"
   }
 ]
