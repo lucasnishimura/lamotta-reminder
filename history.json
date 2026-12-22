@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-24T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "passo a passo rápido",
-    "titulo": "Do forno pra caixa em 3 gestos"
-  },
-  {
-    "data": "2026-11-24T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "O doce que não pode faltar na ceia"
-  },
-  {
     "data": "2026-11-24T13:37-03:00",
     "slot": "tarde_1",
     "formato": "Vitrine do produto",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Enquete: o café da manhã da última terça"
+  },
+  {
+    "data": "2026-12-22T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Terça, 13h38: o que sai da bancada hoje e ainda dá tempo de encomendar"
+  },
+  {
+    "data": "2026-12-22T13:38-03:00",
+    "slot": "tarde_1",
+    "formato": "enquete de sabor",
+    "titulo": "Qual carro-chefe entra na última fornada antes do Natal?"
   }
 ]
