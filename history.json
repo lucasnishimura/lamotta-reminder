@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-24T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Presentear oudevorar?"
-  },
-  {
-    "data": "2026-11-24T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que lascas e não gotas"
-  },
-  {
     "data": "2026-11-24T21:34-03:00",
     "slot": "noite_2",
     "formato": "contagem de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "curiosidade",
     "titulo": "De onde veio o nome chocotone"
+  },
+  {
+    "data": "2026-12-22T19:10-03:00",
+    "slot": "noite_1",
+    "formato": "história da marca",
+    "titulo": "Terça, 19h10: o primeiro Natal da La Motta"
+  },
+  {
+    "data": "2026-12-22T19:10-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "Terça, 19h10: quem fecha as caixas enquanto eu respiro"
   }
 ]
