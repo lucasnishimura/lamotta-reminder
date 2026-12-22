@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-23T21:31-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Segunda, 21h: a lista de Natal já tem nome"
-  },
-  {
-    "data": "2026-11-23T21:31-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "Boa noite com a massa já descansando"
-  },
-  {
     "data": "2026-11-24T08:12-03:00",
     "slot": "manha_1",
     "formato": "bastidor de produção",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "bastidor humano",
     "titulo": "Um nome em cada caixa"
+  },
+  {
+    "data": "2026-12-21T21:29-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Terça, 22/12: a bancada já sabe o que vem"
+  },
+  {
+    "data": "2026-12-21T21:29-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Terça: quantas caixas ainda cabem até quarta"
   }
 ]
