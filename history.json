@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-25T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "ASMR/close",
-    "titulo": "O som da calda quente encontrando o bolo"
-  },
-  {
-    "data": "2026-11-25T10:38-03:00",
-    "slot": "manha_2",
-    "formato": "ingrediente do dia",
-    "titulo": "As frutinhas que só aparecem nessa época"
-  },
-  {
     "data": "2026-11-25T13:37-03:00",
     "slot": "tarde_1",
     "formato": "Cardápio/encomenda",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "bastidor de produção",
     "titulo": "A primeira fornada que abre a véspera do Natal"
+  },
+  {
+    "data": "2026-12-23T16:10-03:00",
+    "slot": "tarde_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Qual sabor eu invento em 2027?"
+  },
+  {
+    "data": "2026-12-23T16:10-03:00",
+    "slot": "tarde_2",
+    "formato": "isso ou aquilo",
+    "titulo": "Sobremesa quente ou gelada na ceia?"
   }
 ]
