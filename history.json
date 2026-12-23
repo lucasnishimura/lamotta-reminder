@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-25T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "bom dia",
-    "titulo": "Bom dia de quarta com a xícara na mão"
-  },
-  {
-    "data": "2026-11-25T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Quarta pede café com quê?"
-  },
-  {
     "data": "2026-11-25T10:38-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "enquete \"o que quer ver amanhã\"",
     "titulo": "Amanhã só dá pra gravar uma coisa — você escolhe"
+  },
+  {
+    "data": "2026-12-23T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "o que estou fazendo agora",
+    "titulo": "Quarta, 23/12: café na bancada e a lista do dia na mão"
+  },
+  {
+    "data": "2026-12-23T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "A primeira fornada que abre a véspera do Natal"
   }
 ]
