@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-25T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "Quinta é o último dia pra garantir o fim de semana"
-  },
-  {
-    "data": "2026-11-25T21:33-03:00",
-    "slot": "noite_2",
-    "formato": "enquete \"o que quer ver amanhã\"",
-    "titulo": "Quinta começa com o quê?"
-  },
-  {
     "data": "2026-11-26T08:12-03:00",
     "slot": "manha_1",
     "formato": "o que estou fazendo agora",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Na véspera, o café vem acompanhado de quê?"
+  },
+  {
+    "data": "2026-12-24T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Véspera, 10h38: o corte que diz se tá pronto"
+  },
+  {
+    "data": "2026-12-24T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Enquanto a fornada fecha, me conta pra quem vai a sua caixa"
   }
 ]
