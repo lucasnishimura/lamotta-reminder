@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-25T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "A mensagem que chegou agora"
-  },
-  {
-    "data": "2026-11-25T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "19h: ainda tem nome pra escrever"
-  },
-  {
     "data": "2026-11-25T21:33-03:00",
     "slot": "noite_2",
     "formato": "prévia do amanhã",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Boa noite, véspera de véspera"
+  },
+  {
+    "data": "2026-12-24T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Véspera de Natal, 8h11: o bom dia da cozinha acesa"
+  },
+  {
+    "data": "2026-12-24T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Na véspera, o café vem acompanhado de quê?"
   }
 ]
