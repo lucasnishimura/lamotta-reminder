@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-26T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "o que estou fazendo agora",
-    "titulo": "8h12: café numa mão, fouet na outra"
-  },
-  {
-    "data": "2026-11-26T08:12-03:00",
-    "slot": "manha_1",
-    "formato": "bastidor de produção",
-    "titulo": "Antes da tampa fechar, o laço"
-  },
-  {
     "data": "2026-11-26T10:37-03:00",
     "slot": "manha_2",
     "formato": "ingrediente do dia",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "caixinha de perguntas",
     "titulo": "Enquanto a fornada fecha, me conta pra quem vai a sua caixa"
+  },
+  {
+    "data": "2026-12-24T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "Ainda dá tempo: o que sai hoje e como pedir"
+  },
+  {
+    "data": "2026-12-24T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz da véspera: até que horas dá pra encomendar hoje?"
   }
 ]
