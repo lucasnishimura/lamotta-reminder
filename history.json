@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-26T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "A dúvida que sempre chega no direct"
-  },
-  {
-    "data": "2026-11-26T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "A briga mais esperada da ceia"
-  },
-  {
     "data": "2026-11-26T19:12-03:00",
     "slot": "noite_1",
     "formato": "bastidor humano",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "isso ou aquilo",
     "titulo": "Chocotone com café ou com espumante?"
+  },
+  {
+    "data": "2026-12-24T21:29-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Amanhã a cozinha acorda cedo e depois descansa"
+  },
+  {
+    "data": "2026-12-24T21:29-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "A última leva do ano sai amanhã de manhã"
   }
 ]
