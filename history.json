@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-26T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "Quinta, 19h: o carro já tá cheio"
-  },
-  {
-    "data": "2026-11-26T19:12-03:00",
-    "slot": "noite_1",
-    "formato": "história da marca",
-    "titulo": "O caderno que começou tudo"
-  },
-  {
     "data": "2026-11-26T21:33-03:00",
     "slot": "noite_2",
     "formato": "contagem de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "contagem de encomendas",
     "titulo": "A última leva do ano sai amanhã de manhã"
+  },
+  {
+    "data": "2026-12-25T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Dia 25, 10h40: a espátula alisando o creme"
+  },
+  {
+    "data": "2026-12-25T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Sobrou chocotone aí?"
   }
 ]
