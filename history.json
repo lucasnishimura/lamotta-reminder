@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-27T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "Confessa: você já escondeu doce pra não dividir?"
-  },
-  {
-    "data": "2026-11-27T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Fruta cristalizada é obrigatória no panetone?"
-  },
-  {
     "data": "2026-11-27T19:12-03:00",
     "slot": "noite_1",
     "formato": "repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "contagem de encomendas",
     "titulo": "Quantas caixas ainda cabem pro Réveillon"
+  },
+  {
+    "data": "2026-12-26T08:09-03:00",
+    "slot": "manha_1",
+    "formato": "o que estou fazendo agora",
+    "titulo": "Sábado, 9h: a cozinha hoje acorda devagar"
+  },
+  {
+    "data": "2026-12-26T08:09-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Sábado, 11h: a bancada já virou Réveillon"
   }
 ]
