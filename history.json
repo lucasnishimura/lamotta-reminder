@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-27T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Sexta, 21h32: 14 caixas prontas pra amanhã"
-  },
-  {
-    "data": "2026-11-27T21:32-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "Amanhã o forno acende às 6h"
-  },
-  {
     "data": "2026-11-28T08:11-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ASMR/close",
     "titulo": "O barulhinho do maçarico no merengue da torta de limão"
+  },
+  {
+    "data": "2026-12-26T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Sábado, 13h40: a bandeja do Réveillon acabou de entrar na bancada"
+  },
+  {
+    "data": "2026-12-26T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz: você sabe até quando dá pra encomendar pro Réveillon?"
   }
 ]
