@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-27T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "cardápio/encomenda",
-    "titulo": "Sexta, 13h38: o que ainda dá tempo de sair daqui hoje"
-  },
-  {
-    "data": "2026-11-27T13:38-03:00",
-    "slot": "tarde_1",
-    "formato": "quiz",
-    "titulo": "Quiz de sexta: você sabe a hora certa de encomendar?"
-  },
-  {
     "data": "2026-11-27T16:10-03:00",
     "slot": "tarde_2",
     "formato": "caixinha de perguntas",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "história da marca",
     "titulo": "O caderno que ainda vive na bancada"
+  },
+  {
+    "data": "2026-12-25T21:29-03:00",
+    "slot": "noite_2",
+    "formato": "boa noite",
+    "titulo": "Boa noite de Natal, da cozinha que hoje ficou quieta"
+  },
+  {
+    "data": "2026-12-25T21:29-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "Quantas caixas ainda cabem pro Réveillon"
   }
 ]
