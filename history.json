@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-29T08:11-03:00",
-    "slot": "manha_1",
-    "formato": "o que estou fazendo agora",
-    "titulo": "Domingo, 8h11: o primeiro café é sempre em pé"
-  },
-  {
-    "data": "2026-11-29T08:11-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Domingo combina com quê?"
-  },
-  {
     "data": "2026-11-29T10:37-03:00",
     "slot": "manha_2",
     "formato": "passo a passo rápido",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "Cardápio/encomenda",
     "titulo": "O caderno do Réveillon aberto pra você"
+  },
+  {
+    "data": "2026-12-27T16:09-03:00",
+    "slot": "tarde_2",
+    "formato": "mito ou verdade",
+    "titulo": "Mito ou verdade: docinho fino aguenta dias na geladeira?"
+  },
+  {
+    "data": "2026-12-27T16:09-03:00",
+    "slot": "tarde_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Me conta o doce que fez sucesso na sua ceia"
   }
 ]
