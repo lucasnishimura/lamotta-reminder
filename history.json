@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-28T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que a massa descansa até amanhã"
-  },
-  {
-    "data": "2026-11-28T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Laço de fita ou bilhete à mão?"
-  },
-  {
     "data": "2026-11-28T19:11-03:00",
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Boa noite: o domingo já tá na geladeira"
+  },
+  {
+    "data": "2026-12-27T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Domingo, 27: o café que a gente toma devagar depois do Natal"
+  },
+  {
+    "data": "2026-12-27T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Domingo, 9h: a primeira fornada do Réveillon saindo do forno"
   }
 ]
