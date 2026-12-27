@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-28T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "Sábado à noite: a caixa fechando antes de sair"
-  },
-  {
-    "data": "2026-11-28T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "Sábado, 21h: a mensagem que me fez parar"
-  },
-  {
     "data": "2026-11-28T21:37-03:00",
     "slot": "noite_2",
     "formato": "aviso de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "bastidor de produção",
     "titulo": "Domingo, 9h: a primeira fornada do Réveillon saindo do forno"
+  },
+  {
+    "data": "2026-12-27T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "A torta de limão do Réveillon em 3 cortes"
+  },
+  {
+    "data": "2026-12-27T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Enquanto a fornada assa, manda sua dúvida"
   }
 ]
