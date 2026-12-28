@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-29T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "Repost de cliente",
-    "titulo": "Domingo, 19h: a foto que chegou da casa dela"
-  },
-  {
-    "data": "2026-11-29T19:11-03:00",
-    "slot": "noite_1",
-    "formato": "História da marca",
-    "titulo": "Domingo, 21h: de onde vem La Motta"
-  },
-  {
     "data": "2026-11-29T21:37-03:00",
     "slot": "noite_2",
     "formato": "prévia do amanhã",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "O que acompanha o café dessa segunda"
+  },
+  {
+    "data": "2026-12-28T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "Segunda, 10h37: a barra de chocolate belga que abre a semana"
+  },
+  {
+    "data": "2026-12-28T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "O barulhinho do brigadeiro chegando no ponto"
   }
 ]
