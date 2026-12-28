@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-29T21:37-03:00",
-    "slot": "noite_2",
-    "formato": "prévia do amanhã",
-    "titulo": "Amanhã o mês vira e a lista de Natal abre"
-  },
-  {
-    "data": "2026-11-29T21:37-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "Domingo apagando a luz, mas o direct continua aceso"
-  },
-  {
     "data": "2026-11-30T08:14-03:00",
     "slot": "manha_1",
     "formato": "bastidor de produção",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "ASMR/close",
     "titulo": "O barulhinho do brigadeiro chegando no ponto"
+  },
+  {
+    "data": "2026-12-28T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Segunda, 13h40: o que ainda sai da bancada hoje"
+  },
+  {
+    "data": "2026-12-28T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "O que ainda dá pra encomendar pro Réveillon (e até quando)"
   }
 ]
