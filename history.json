@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-29T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Domingo, 16h: beirada ou miolo?"
-  },
-  {
-    "data": "2026-11-29T16:10-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Por que o panetone descansa de cabeça pra baixo"
-  },
-  {
     "data": "2026-11-29T19:11-03:00",
     "slot": "noite_1",
     "formato": "Repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "enquete \"o que quer ver amanhã\"",
     "titulo": "Amanhã só dá tempo de gravar uma coisa"
+  },
+  {
+    "data": "2026-12-28T08:12-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Segunda, 8h: a bancada acordando pro Réveillon"
+  },
+  {
+    "data": "2026-12-28T08:12-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "O que acompanha o café dessa segunda"
   }
 ]
