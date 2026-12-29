@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-30T21:48-03:00",
-    "slot": "noite_2",
-    "formato": "aviso de encomendas",
-    "titulo": "Segunda, 21h48: amanhã o calendário vira"
-  },
-  {
-    "data": "2026-11-30T21:48-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "21h48: bancada limpa, forno frio"
-  },
-  {
     "data": "2026-12-01T08:17-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "curiosidade",
     "titulo": "Por que não tem bolo pronto na vitrine"
+  },
+  {
+    "data": "2026-12-29T19:09-03:00",
+    "slot": "noite_1",
+    "formato": "história da marca",
+    "titulo": "Terça à noite: a história que cabe dentro da caixa"
+  },
+  {
+    "data": "2026-12-29T19:09-03:00",
+    "slot": "noite_1",
+    "formato": "bastidor humano",
+    "titulo": "19h: a última entrega do ano saindo pela porta"
   }
 ]
