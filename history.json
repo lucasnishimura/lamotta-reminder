@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-30T19:13-03:00",
-    "slot": "noite_1",
-    "formato": "unboxing/embalagem",
-    "titulo": "Segunda, 19h13: a caixa que ninguém vê antes de chegar"
-  },
-  {
-    "data": "2026-11-30T19:13-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "As nove mãos escritas da segunda"
-  },
-  {
     "data": "2026-11-30T21:48-03:00",
     "slot": "noite_2",
     "formato": "aviso de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_1",
     "formato": "enquete de sabor",
     "titulo": "Você escolhe a última fornada de hoje"
+  },
+  {
+    "data": "2026-12-29T16:09-03:00",
+    "slot": "tarde_2",
+    "formato": "isso ou aquilo",
+    "titulo": "A última encomenda de 2026 é pra quem?"
+  },
+  {
+    "data": "2026-12-29T16:09-03:00",
+    "slot": "tarde_2",
+    "formato": "curiosidade",
+    "titulo": "Por que não tem bolo pronto na vitrine"
   }
 ]
