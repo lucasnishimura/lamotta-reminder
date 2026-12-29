@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-11-30T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "Curiosidade",
-    "titulo": "Segunda, 16h: por que o chocolate belga brilha"
-  },
-  {
-    "data": "2026-11-30T16:11-03:00",
-    "slot": "tarde_2",
-    "formato": "Isso ou aquilo",
-    "titulo": "Panetone ou chocotone na ceia?"
-  },
-  {
     "data": "2026-11-30T19:13-03:00",
     "slot": "noite_1",
     "formato": "unboxing/embalagem",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "boa noite",
     "titulo": "Boa noite de quem apaga a luz da cozinha às 21h34"
+  },
+  {
+    "data": "2026-12-29T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "vitrine do produto",
+    "titulo": "Terça, 13h40: o que ainda dá pra sair hoje"
+  },
+  {
+    "data": "2026-12-29T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "enquete de sabor",
+    "titulo": "Você escolhe a última fornada de hoje"
   }
 ]
