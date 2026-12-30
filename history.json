@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-01T08:17-03:00",
-    "slot": "manha_1",
-    "formato": "bom dia",
-    "titulo": "Terça, 1º de dezembro: a cozinha acordou em modo Natal"
-  },
-  {
-    "data": "2026-12-01T08:17-03:00",
-    "slot": "manha_1",
-    "formato": "bastidor de produção",
-    "titulo": "As primeiras caixas de dezembro"
-  },
-  {
     "data": "2026-12-01T10:43-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "bastidor humano",
     "titulo": "19h: a última entrega do ano saindo pela porta"
+  },
+  {
+    "data": "2026-12-29T21:30-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Amanhã a cozinha acorda cedo pra fechar o ano"
+  },
+  {
+    "data": "2026-12-29T21:30-03:00",
+    "slot": "noite_2",
+    "formato": "enquete \"o que quer ver amanhã\"",
+    "titulo": "Escolhe o que eu gravo amanhã antes do corre"
   }
 ]
