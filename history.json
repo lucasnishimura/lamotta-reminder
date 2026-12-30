@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-01T13:42-03:00",
-    "slot": "tarde_1",
-    "formato": "cardápio/encomenda",
-    "titulo": "Terça, 13h42: encomendar é mais fácil do que parece"
-  },
-  {
-    "data": "2026-12-01T13:42-03:00",
-    "slot": "tarde_1",
-    "formato": "enquete de sabor",
-    "titulo": "Terça, 13h48: qual entra na próxima fornada?"
-  },
-  {
     "data": "2026-12-01T16:15-03:00",
     "slot": "tarde_2",
     "formato": "mito ou verdade",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "o que estou fazendo agora",
     "titulo": "8h11: café na mão e o caderno na última página"
+  },
+  {
+    "data": "2026-12-30T10:38-03:00",
+    "slot": "manha_2",
+    "formato": "passo a passo rápido",
+    "titulo": "O último doce de 2026 em 3 cortes"
+  },
+  {
+    "data": "2026-12-30T10:38-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "Enquanto o último doce esfria"
   }
 ]
