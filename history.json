@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-01T16:15-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Terça, 16h05: o mito do panetone que dura pouco"
-  },
-  {
-    "data": "2026-12-01T16:15-03:00",
-    "slot": "tarde_2",
-    "formato": "curiosidade",
-    "titulo": "Terça, 16h20: os furinhos que ninguém repara"
-  },
-  {
     "data": "2026-12-01T19:16-03:00",
     "slot": "noite_1",
     "formato": "história da marca",
@@ -1798,5 +1786,17 @@
     "slot": "manha_2",
     "formato": "caixinha de perguntas",
     "titulo": "Enquanto o último doce esfria"
+  },
+  {
+    "data": "2026-12-30T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "cardápio/encomenda",
+    "titulo": "Do WhatsApp pra sua ceia em 2 toques"
+  },
+  {
+    "data": "2026-12-30T13:37-03:00",
+    "slot": "tarde_1",
+    "formato": "quiz",
+    "titulo": "Quiz: qual doce é o campeão da ceia?"
   }
 ]
