@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-01T21:43-03:00",
-    "slot": "noite_2",
-    "formato": "Enquete \"o que quer ver amanhã\"",
-    "titulo": "Terça, 21h43: amanhã quem escolhe é você"
-  },
-  {
-    "data": "2026-12-01T21:43-03:00",
-    "slot": "noite_2",
-    "formato": "Prévia do amanhã",
-    "titulo": "Terça, 21h43: amanhã tem nome e sobrenome no forno"
-  },
-  {
     "data": "2026-12-02T08:16-03:00",
     "slot": "manha_1",
     "formato": "o que estou fazendo agora",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "caixinha de perguntas",
     "titulo": "A caixinha do último dia do ano"
+  },
+  {
+    "data": "2026-12-31T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Café de quem trabalha de pé"
+  },
+  {
+    "data": "2026-12-31T08:11-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "A bancada que vive cheia hoje tem espaço"
   }
 ]
