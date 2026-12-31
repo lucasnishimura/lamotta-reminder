@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-02T08:16-03:00",
-    "slot": "manha_1",
-    "formato": "o que estou fazendo agora",
-    "titulo": "8h16 de quarta: café numa mão, manteiga na outra"
-  },
-  {
-    "data": "2026-12-02T08:16-03:00",
-    "slot": "manha_1",
-    "formato": "enquete leve",
-    "titulo": "Pão ou bolo? A mesa de quarta responde"
-  },
-  {
     "data": "2026-12-02T10:43-03:00",
     "slot": "manha_2",
     "formato": "ASMR/close",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "bastidor de produção",
     "titulo": "A bancada que vive cheia hoje tem espaço"
+  },
+  {
+    "data": "2026-12-31T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "O barulhinho do papel manteiga e da massa caindo na forma"
+  },
+  {
+    "data": "2026-12-31T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "O limão siciliano que é o coração da torta mais pedida"
   }
 ]
