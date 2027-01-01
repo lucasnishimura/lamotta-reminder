@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-02T16:15-03:00",
-    "slot": "tarde_2",
-    "formato": "isso ou aquilo",
-    "titulo": "Quentinho do forno ou geladinho de um dia pra outro?"
-  },
-  {
-    "data": "2026-12-02T16:15-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Panetone só fica bom depois de uns dias descansando?"
-  },
-  {
     "data": "2026-12-02T19:15-03:00",
     "slot": "noite_1",
     "formato": "repost de cliente",
@@ -1798,5 +1786,17 @@
     "slot": "noite_1",
     "formato": "história da marca",
     "titulo": "O primeiro Réveillon da La Motta"
+  },
+  {
+    "data": "2026-12-31T21:34-03:00",
+    "slot": "noite_2",
+    "formato": "contagem de encomendas",
+    "titulo": "A última contagem de 2026"
+  },
+  {
+    "data": "2026-12-31T21:34-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Amanhã a cozinha dorme"
   }
 ]
