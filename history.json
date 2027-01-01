@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-02T19:15-03:00",
-    "slot": "noite_1",
-    "formato": "repost de cliente",
-    "titulo": "Quarta, 19h15: a mensagem que chegou junto com a foto do prato vazio"
-  },
-  {
-    "data": "2026-12-02T19:15-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "Quarta, 19h15: o bilhete escrito à mão antes da caixa fechar"
-  },
-  {
     "data": "2026-12-02T21:45-03:00",
     "slot": "noite_2",
     "formato": "contagem de encomendas",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "prévia do amanhã",
     "titulo": "Amanhã a cozinha dorme"
+  },
+  {
+    "data": "2027-01-01T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "bom dia",
+    "titulo": "Bom dia, 2027: a cozinha acordou devagar"
+  },
+  {
+    "data": "2027-01-01T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "bastidor de produção",
+    "titulo": "Organizando o ateliê pro primeiro dia do ano"
   }
 ]
