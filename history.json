@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-02T21:45-03:00",
-    "slot": "noite_2",
-    "formato": "contagem de encomendas",
-    "titulo": "Quarta, 21h45: a lista de quinta já tem nome"
-  },
-  {
-    "data": "2026-12-02T21:45-03:00",
-    "slot": "noite_2",
-    "formato": "boa noite",
-    "titulo": "Quarta, 21h45: o avental pendurado e a luz apagando"
-  },
-  {
     "data": "2026-12-03T08:17-03:00",
     "slot": "manha_1",
     "formato": "bom dia",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "bastidor de produção",
     "titulo": "Organizando o ateliê pro primeiro dia do ano"
+  },
+  {
+    "data": "2027-01-01T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "O primeiro bolo de 2027 começa com farinha na peneira"
+  },
+  {
+    "data": "2027-01-01T10:37-03:00",
+    "slot": "manha_2",
+    "formato": "caixinha de perguntas",
+    "titulo": "O primeiro bolo no forno e você me contando o que quer ver esse ano"
   }
 ]
