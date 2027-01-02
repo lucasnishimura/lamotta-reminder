@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-03T16:14-03:00",
-    "slot": "tarde_2",
-    "formato": "mito ou verdade",
-    "titulo": "Panetone guardado na geladeira: mito ou verdade?"
-  },
-  {
-    "data": "2026-12-03T16:14-03:00",
-    "slot": "tarde_2",
-    "formato": "caixinha de perguntas",
-    "titulo": "Qual doce te leva direto pro Natal da infância?"
-  },
-  {
     "data": "2026-12-03T19:15-03:00",
     "slot": "noite_1",
     "formato": "bastidor humano",
@@ -1798,5 +1786,17 @@
     "slot": "noite_2",
     "formato": "enquete \"o que quer ver amanhã\"",
     "titulo": "Sábado tem fornada: escolhe o que aparece primeiro"
+  },
+  {
+    "data": "2027-01-02T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "o que estou fazendo agora",
+    "titulo": "8h10 de sábado: a cozinha abrindo no ritmo de fim de semana"
+  },
+  {
+    "data": "2027-01-02T08:10-03:00",
+    "slot": "manha_1",
+    "formato": "enquete leve",
+    "titulo": "Sábado pede café da manhã reforçado"
   }
 ]
