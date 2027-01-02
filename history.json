@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-03T13:44-03:00",
-    "slot": "tarde_1",
-    "formato": "cardápio/encomenda",
-    "titulo": "Quinta, 13h44: o que ainda sai hoje (e até quando dá pra pedir)"
-  },
-  {
-    "data": "2026-12-03T13:44-03:00",
-    "slot": "tarde_1",
-    "formato": "quiz",
-    "titulo": "Quiz de quinta: o que vem dentro da caixa de presente?"
-  },
-  {
     "data": "2026-12-03T16:14-03:00",
     "slot": "tarde_2",
     "formato": "mito ou verdade",
@@ -1798,5 +1786,17 @@
     "slot": "tarde_2",
     "formato": "mito ou verdade",
     "titulo": "Mito ou verdade: doce artesanal estraga mais rápido no verão?"
+  },
+  {
+    "data": "2027-01-01T21:28-03:00",
+    "slot": "noite_2",
+    "formato": "prévia do amanhã",
+    "titulo": "Sábado, 2: a primeira fornada de 2027 já tem hora"
+  },
+  {
+    "data": "2027-01-01T21:28-03:00",
+    "slot": "noite_2",
+    "formato": "enquete \"o que quer ver amanhã\"",
+    "titulo": "Sábado tem fornada: escolhe o que aparece primeiro"
   }
 ]
