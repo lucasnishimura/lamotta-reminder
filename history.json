@@ -1,17 +1,5 @@
 [
   {
-    "data": "2026-12-03T19:15-03:00",
-    "slot": "noite_1",
-    "formato": "bastidor humano",
-    "titulo": "Quinta, 19h15: o carro voltando com as caixas vazias"
-  },
-  {
-    "data": "2026-12-03T19:15-03:00",
-    "slot": "noite_1",
-    "formato": "história da marca",
-    "titulo": "Quinta, 19h15: o caderno da primeira encomenda"
-  },
-  {
     "data": "2026-12-03T21:53-03:00",
     "slot": "noite_2",
     "formato": "prévia do amanhã",
@@ -1798,5 +1786,17 @@
     "slot": "manha_1",
     "formato": "enquete leve",
     "titulo": "Sábado pede café da manhã reforçado"
+  },
+  {
+    "data": "2027-01-02T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "ingrediente do dia",
+    "titulo": "As frutas vermelhas que chegaram da feira"
+  },
+  {
+    "data": "2027-01-02T10:36-03:00",
+    "slot": "manha_2",
+    "formato": "ASMR/close",
+    "titulo": "Manteiga derretendo e açúcar caindo devagar"
   }
 ]
